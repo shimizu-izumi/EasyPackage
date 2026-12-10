@@ -1,0 +1,23 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.1.0",
+    "FriendlyName": "Easy Package",
+    "Description": "Designed to make mod packaging for Unreal Engine easier",
+    "Category": "Other",
+    "CreatedBy": "Shimizu Izumi",
+    "CreatedByURL": "https://github.com/shimizu-izumi",
+    "DocsURL": "",
+    "MarketplaceURL": "",
+    "CanContainContent": false,
+    "IsBetaVersion": false,
+    "IsExperimentalVersion": true,
+    "Installed": false,
+    "Modules": [
+        {
+            "Name": "EasyPackage",
+            "Type": "Editor",
+            "LoadingPhase": "Default"
+        }
+    ]
+}
